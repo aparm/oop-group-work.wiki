@@ -1,4 +1,5 @@
 [Home](https://github.com/aparm/oop-group-work/wiki)
+
 [Rühmatöö nr. 2](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-2)
 
 ## Klassid:
