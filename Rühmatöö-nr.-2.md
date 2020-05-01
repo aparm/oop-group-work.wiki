@@ -95,15 +95,15 @@ Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R
 
 ## Rühmaliikme panus:
 
-**Aleksei** - GUI kood, Customer kood, Order kood, Product.Product kood, Worker.Worker kood.
+**Aleksei** - tbd
 
-Tööaeg: 15 tundi
+Tööaeg: tbd tundi
 
-**Aleksander** - Main lihtsustamine, Worker.Worker ja Product.Product lihtsustamine, Product_<Product_name>, Worker_<Worker_Name>, README
+**Aleksander** - tbd
 
-Tööaeg: 10 tundi
+Tööaeg: tbd tundi
 
-**Koos** - Vea eemaldus, soovitused kuidas teha parem või lihtsustada
+**Koos** - tbd
 
 ## Tegemise mured:
 
