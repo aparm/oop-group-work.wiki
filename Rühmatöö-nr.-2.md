@@ -70,7 +70,7 @@ OrdersList.loadFromFile() - Lisame juba antud orders failist "orders.dat".
 
 ## Tegemise protsess:
 
-Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1).
+Sama, mis oli [Rühmatöös nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1).
 
 ## Rühmaliikme panus:
 
@@ -94,4 +94,4 @@ Rakendasime juba olevat projekti sellega, mida õppisime OOP-is. Oleme rahul.
 
 ## Korrektne töötamine:
 
-Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1).
+Sama, mis oli [Rühmatöös nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1).
