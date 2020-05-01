@@ -4,38 +4,67 @@
 
 ## Klassid:
 
-### CustomerList - 
+### CustomersList - 
 
 #### Meetodid
+
+addCustomer() -
+
+findCustomer() -
+
+saveToFile() -
+
+loadFromFile() -
 
 ### ProductsList - 
 
 #### Meetodid
 
+addProduct() -
+
+saveToFile() -
+
+loadFromFile() -
+
 ### WorkersList - 
 
 #### Meetodid
+
+addWorker() -
+
+findWorker() -
+
+saveToFile() -
+
+loadFromFile() -
 
 ### OrdersList - 
 
 #### Meetodid
 
+addOrder() -
+
+saveToFile() -
+
+loadFromFile() -
 
 ### GUI - 
 
 #### Meetodid
 
-### Main - 
+makeOrder() -
+
+### Main - peameetod.
 
 #### Meetodid
 
-### Order - 
+ProductsList.loadFromFile() - Lisame juba antud tooteid failist "products.dat".
 
-#### Meetodid
+CustomersList.loadFromFile() - Lisame juba antud kliente failist "customers.dat".
 
-### OrderWithCustomer - 
+WorkersList.loadFromFile() - Lisame juba antud töötajaid failist "workers.dat".
 
-#### Meetodid
+OrdersList.loadFromFile() - Lisame juba antud orders failist "orders.dat".
 
 ## Tegemise protsess:
 
