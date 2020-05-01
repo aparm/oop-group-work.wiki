@@ -1,5 +1,3 @@
- # Rühmatöö nr. 1
-
 ## Autorid:
 Aleksei Parm, Aleksander Daniel Veske
 
