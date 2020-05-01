@@ -8,15 +8,32 @@
 
 #### Meetodid
 
-### CustomerList - 
+### ProductsList - 
 
 #### Meetodid
 
-### CustomerList - 
+### WorkersList - 
 
 #### Meetodid
 
-### CustomerList - 
+### OrdersList - 
+
+#### Meetodid
+
+
+### GUI - 
+
+#### Meetodid
+
+### Main - 
+
+#### Meetodid
+
+### Order - 
+
+#### Meetodid
+
+### OrderWithCustomer - 
 
 #### Meetodid
 
