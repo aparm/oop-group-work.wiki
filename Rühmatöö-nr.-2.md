@@ -4,55 +4,57 @@
 
 ## Klassid:
 
-### CustomersList - 
+### CustomersList - klass, mis loob kliendi listi ja salvestab seda faili/laadib failist
 
 #### Meetodid
 
-addCustomer() -
+addCustomer() - andme võtmine klassist Customer
 
-findCustomer() -
+findCustomer() - vaatame, kas kliendi kood on võrdne
 
-saveToFile() -
+saveToFile() - andme salvestamine faili
 
-loadFromFile() -
+loadFromFile() - andme laadimine failist
 
-### ProductsList - 
-
-#### Meetodid
-
-addProduct() -
-
-saveToFile() -
-
-loadFromFile() -
-
-### WorkersList - 
+### ProductsList - klass, mis loob toote listi ja salvestab seda faili/laadib failist
 
 #### Meetodid
 
-addWorker() -
+addProduct() - andme võtmine klassist Products
 
-findWorker() -
+saveToFile() - andme salvestamine faili
 
-saveToFile() -
+loadFromFile() - andme laadimine failist
 
-loadFromFile() -
-
-### OrdersList - 
+### WorkersList - klass, mis loob töötajate listi ja salvestab seda faili/laadib failist
 
 #### Meetodid
 
-addOrder() -
+addWorker() - andme võtmine klassist Worker
 
-saveToFile() -
+findWorker() - vaatame, kas töötaja nimi on võrdne
 
-loadFromFile() -
+saveToFile() - andme salvestamine faili
 
-### GUI - 
+loadFromFile() - andme laadimine failist
+
+### OrdersList - klass, mis loob tellimuste listi ja salvestab seda faili/laadib failist
 
 #### Meetodid
 
-makeOrder() -
+addOrder() - andme võtmine klassist Order
+
+saveToFile() - andme salvestamine faili
+
+loadFromFile() - andme laadimine failist
+
+### GUI - klass, mis kujutab kõik, mis on tehtud projektis
+
+#### Meetodid
+
+makeOrder() - nüüd saab scrollida
+
+teised meetodid - minor changes
 
 ### Main - peameetod.
 
@@ -72,24 +74,24 @@ Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R
 
 ## Rühmaliikme panus:
 
-**Aleksei** - tbd
+**Aleksei** - ProductsList, WorkersList, CustomersList
 
-Tööaeg: tbd tundi
+Tööaeg: 7 tundi
 
-**Aleksander** - tbd
+**Aleksander** - wiki, OrdersList
 
-Tööaeg: tbd tundi
+Tööaeg: 7 tundi
 
-**Koos** - tbd
+**Koos** - GUI, veaparandamine
 
 ## Tegemise mured:
 
-tbd
+Kontrolltööd.
 
 ## Hinnang:
 
-tbd
+Rakendasime juba olevat projekti sellega, mida õppisime OOP-is. Oleme rahul.
 
 ## Korrektne töötamine:
 
-tbd
+Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1).
