@@ -90,13 +90,8 @@ addWorker() - uue töötajate lisamine
 toString() - töötaja tabeli prindimine aknasse Show workers
 
 ## Tegemise protsess:
-1. Idee loomine.
-2. Mõtlemine, kuidas seda teha.
-3. Kohustuse jagamine.
-4. Töö algus.
-5. Veade eemaldus.
-6. Koodi lihtsustamine.
-7. Töö lõpp.
+
+Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1) -l.
 
 ## Rühmaliikme panus:
 
@@ -112,12 +107,12 @@ Tööaeg: 10 tundi
 
 ## Tegemise mured:
 
-Ei saanud lisada workingTime andmeid ja samuti kuidas lisada Product_<Product_name>, Worker_<Worker_Name> (et kasutaks vastavaid klasse toote ja töötajate lisamises)
+tbd
 
 ## Hinnang:
 
-Me oleme rahul sellega, mida tegime. Saab arendada seda, millega olid mured.
+tbd
 
 ## Korrektne töötamine:
 
-Pärast GUI käivitamise vaatasime, kas on tulemus, mida me ootasime, või mitte. Samuti vaatasime kas on errorit või mitte.
+tbd
