@@ -91,7 +91,7 @@ toString() - töötaja tabeli prindimine aknasse Show workers
 
 ## Tegemise protsess:
 
-Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1) -l.
+Sama, mis oli [Rühmatöö nr. 1](https://github.com/aparm/oop-group-work/wiki/R%C3%BChmat%C3%B6%C3%B6-nr.-1).
 
 ## Rühmaliikme panus:
 
